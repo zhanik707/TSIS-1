@@ -1,0 +1,5 @@
+host = "localhost"
+database = "phonebook_db"
+user = "postgres"
+password = "160216bosya"
+port = "5432"
